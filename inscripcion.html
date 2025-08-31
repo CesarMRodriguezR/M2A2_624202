@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de inscripción</title>
+</head>
+<body>
+    <h1>Inscripción a Torneo de Videojuegos</h1>
+    <form action="" method="POST">
+        <table border="3" cellpadding="10">
+            <tr>
+                <th align="left"><label for="nombre">Nombre del jugador:</label></th>
+                <td><input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" minlength="3" maxlength="15" required></td>
+            </tr>
+            <tr>
+                <th align="left"><label for="correo">Correo electrónico:</label></th>
+                <td><input type="email" id="correo" name="correo" placeholder="Escribe tu correo" required></td>
+            </tr>
+            <tr>
+                <th align="left"><label for="edad">Edad:</label></th>
+                <td><input type="number" id="edad" name="edad" min="12" max="40" required></td>
+            </tr>
+            <tr>
+                <th align="left"><label for="nickname">Nickname en el juego:</label></th>
+                <td><input type="text" id="nickname" name="nickname" placeholder="Escribe tu nickname" pattern="[A-Za-z0-9]+" title="Solo usar letras y números."></td>
+            </tr>
+            <tr>
+                <th align="left">Categoría:</th>
+                <td>
+                    <input type="radio" id="principiante" name="categoria" value="principiante" required><label for="principiante">Principiante</label>
+                    <input type="radio" id="intermedio" name="categoria" value="intermedio"><label for="intermedio">Intermedio</label>
+                    <input type="radio" id="experto" name="categoria" value="experto"><label for="experto">Experto</label></td>
+            </tr>
+            <tr>
+                <th align="left">Juegos favoritos:</th>
+                <td>
+                    <input type="checkbox" id="smash" name="juegos" value="smash"><label for="smash">Smash</label>
+                    <input type="checkbox" id="fortnite" name="juegos" value="fortnite"><label for="fortnite">Fortnite</label>
+                    <input type="checkbox" id="fifa" name="juegos" value="fifa"><label for="fifa">FIFA</label></td>
+            </tr>
+            <tr>
+                <th align="left"><label for="fecha">Fecha inscripción:</label></th>
+                <td><input type="date" id="fecha" name="fecha" min="2025-01-01" max="2025-12-31"></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Restablecer">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
